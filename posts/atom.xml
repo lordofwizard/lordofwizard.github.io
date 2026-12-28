@@ -1,0 +1,253 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
+    <title>LordOfWizard&#39;s Blog - Blog</title>
+    <subtitle>also known as Advait Pandharpurkar</subtitle>
+    <link rel="self" type="application/atom+xml" href="https://lordofwizard.com/posts/atom.xml"/>
+    <link rel="alternate" type="text/html" href="https://lordofwizard.com/posts/"/>
+    <generator uri="https://www.getzola.org/">Zola</generator>
+    <updated>2025-11-20T00:00:00+00:00</updated>
+    <id>https://lordofwizard.com/posts/atom.xml</id>
+    <entry xml:lang="en">
+        <title>Karma Bhoomi</title>
+        <published>2025-11-20T00:00:00+00:00</published>
+        <updated>2025-11-20T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lordofwizard.com/posts/karmabhoomi/"/>
+        <id>https://lordofwizard.com/posts/karmabhoomi/</id>
+        
+        <content type="html" xml:base="https://lordofwizard.com/posts/karmabhoomi/">&lt;p&gt;So I am back in pune!&lt;/p&gt;
+&lt;p&gt;by definition &lt;code&gt;karma&lt;/code&gt; has different meanings, but &lt;code&gt;karmabhoomi&lt;/code&gt; has been the exact same thing by meaning. For Arjuna that was the battlefield of kurushetra, for me it&#39;s pune. Always been pune.&lt;br /&gt;
+I came here for getting a college degree, in a college not so well know, not super good either (if ur from my college, hello!).  I have been to pune previously many times, I have many relatives here, and it&#39;s been a city of bustling cars, and hard concrete roads, and filled with youth. As a kid I remember going near parvati with my parents and drinking a cold &quot;Sujata&#39;s Mastani&quot; and I knew this city is gonna grow up on me.&lt;/p&gt;
+&lt;p&gt;My First job, first internship and yeah maybe first everything&#39;s been in this city. Initially I was awed by the people here, always on their own zone, but never out of your business. I have met atleast 10 karens here that I remember destinctively, but also remember the uncles who gave me a smile when I bought coffee from their shop.&lt;/p&gt;
+&lt;p&gt;When I came here, I was legit surprised how can a city this condenced feel so hugh. I remember firstime going to Katraj and the city never seems to end at all. The night experience and busting crowd and never ending traffic.  In college days, I got to learn a lot about the workings of the city, public transport and stuff and Pune is as big as it gets.&lt;/p&gt;
+&lt;p&gt;Althrough to this day I haven&#39;t explored the pcmp area a bit&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>My NixOS Basic no bs bare install guide</title>
+        <published>2025-10-10T00:00:00+00:00</published>
+        <updated>2025-10-10T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lordofwizard.com/posts/techbuzz/nixos-base/"/>
+        <id>https://lordofwizard.com/posts/techbuzz/nixos-base/</id>
+        
+        <content type="html" xml:base="https://lordofwizard.com/posts/techbuzz/nixos-base/">&lt;p&gt;&lt;img src=&quot;/img/nixgirl.webp&quot; alt=&quot;nixgirl&quot; /&gt;
+(for legacy bios only)&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;Download the iso from &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://nixos.org/download/&quot;&gt;this link&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;now it&#39;s time to partition stuff&lt;/li&gt;
+&lt;/ol&gt;
+&lt;h2 id=&quot;partition-table-should-be-like-this-yo&quot;&gt;Partition table should be like this yo&lt;/h2&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Device&lt;/th&gt;&lt;th&gt;Mount Point&lt;/th&gt;&lt;th&gt;Type&lt;/th&gt;&lt;th&gt;Filesystem&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;/dev/vda1&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;/boot&lt;/code&gt;&lt;/td&gt;&lt;td&gt;boot partition&lt;/td&gt;&lt;td&gt;ext4&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;/dev/vda2&lt;/code&gt;&lt;/td&gt;&lt;td&gt;swap&lt;/td&gt;&lt;td&gt;swap&lt;/td&gt;&lt;td&gt;swap&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;/dev/vda3&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;/&lt;/code&gt;&lt;/td&gt;&lt;td&gt;root&lt;/td&gt;&lt;td&gt;ext4&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;note this is on a qemu system so beware, change partition names according to your need&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;td&gt;&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;ol start=&quot;3&quot;&gt;
+&lt;li&gt;format the partitions&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mkfs.ext4&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda1&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mkswap&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda2&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mkfs.ext4&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda3&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;ol start=&quot;4&quot;&gt;
+&lt;li&gt;Mount these sons of Bits&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mount&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda3&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /mnt&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mkdir&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /mnt/boot&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mount&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda1&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /mnt/boot&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;swapon&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda2&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;ol start=&quot;5&quot;&gt;
+&lt;li&gt;generate the god damn configuration&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;nixos-generate-config&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; -&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt;-root&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /mnt&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;vim&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /mnt/etc/nixos/configuration.nix&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;ol start=&quot;6&quot;&gt;
+&lt;li&gt;Now change these follwing options i guess.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;nix&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;boot&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;loader&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;grub&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;enable&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; true&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;boot&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;loader&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;grub&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;device&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; &amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;/dev/vda&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;&amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;span class=&quot;z-l-5 z-d-3&quot;&gt;  #&lt;/span&gt;&lt;span class=&quot;z-l-5 z-d-3&quot;&gt; not /dev/vda1&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;networking&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;hostName&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; &amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;hostname&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;&amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;span class=&quot;z-l-5 z-d-3&quot;&gt;  #&lt;/span&gt;&lt;span class=&quot;z-l-5 z-d-3&quot;&gt; or any name you want&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;services&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;openssh&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;enable&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; true&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;ol start=&quot;7&quot;&gt;
+&lt;li&gt;then install using this command&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;plain&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;nixos-install&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;ol start=&quot;8&quot;&gt;
+&lt;li&gt;it should be done then reboot using &lt;code&gt;reboot&lt;/code&gt; lol.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;hr /&gt;
+&lt;h2 id=&quot;for-uefi-systems-additional-instructions&quot;&gt;For UEFI systems (additional instructions)&lt;/h2&gt;
+&lt;p&gt;If you&#39;re on a UEFI system instead of legacy BIOS, here&#39;s what changes:&lt;/p&gt;
+&lt;h3 id=&quot;partition-table-for-uefi&quot;&gt;Partition table for UEFI&lt;/h3&gt;
+&lt;table&gt;&lt;thead&gt;&lt;tr&gt;&lt;th&gt;Device&lt;/th&gt;&lt;th&gt;Mount Point&lt;/th&gt;&lt;th&gt;Type&lt;/th&gt;&lt;th&gt;Filesystem&lt;/th&gt;&lt;/tr&gt;&lt;/thead&gt;&lt;tbody&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;/dev/vda1&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;/boot&lt;/code&gt;&lt;/td&gt;&lt;td&gt;EFI System Partition&lt;/td&gt;&lt;td&gt;vfat&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;/dev/vda2&lt;/code&gt;&lt;/td&gt;&lt;td&gt;swap&lt;/td&gt;&lt;td&gt;swap&lt;/td&gt;&lt;td&gt;swap&lt;/td&gt;&lt;/tr&gt;
+&lt;tr&gt;&lt;td&gt;&lt;code&gt;/dev/vda3&lt;/code&gt;&lt;/td&gt;&lt;td&gt;&lt;code&gt;/&lt;/code&gt;&lt;/td&gt;&lt;td&gt;root&lt;/td&gt;&lt;td&gt;ext4&lt;/td&gt;&lt;/tr&gt;
+&lt;/tbody&gt;&lt;/table&gt;
+&lt;h3 id=&quot;format-partitions-for-uefi&quot;&gt;Format partitions for UEFI&lt;/h3&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mkfs.vfat&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; -&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt;F&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; 32&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda1&lt;/span&gt;&lt;span class=&quot;z-l-5 z-d-3&quot;&gt;  #&lt;/span&gt;&lt;span class=&quot;z-l-5 z-d-3&quot;&gt; EFI partition needs vfat&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mkswap&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda2&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mkfs.ext4&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda3&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&quot;mount-stays-the-same&quot;&gt;Mount stays the same&lt;/h3&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;shellscript&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mount&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda3&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /mnt&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mkdir&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /mnt/boot&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;mount&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda1&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /mnt/boot&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;swapon&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; /dev/vda2&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;h3 id=&quot;configuration-changes-for-uefi&quot;&gt;Configuration changes for UEFI&lt;/h3&gt;
+&lt;p&gt;Instead of GRUB on legacy BIOS, use systemd-boot:&lt;/p&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;nix&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;boot&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;loader&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;systemd-boot&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;enable&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; true&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;boot&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;loader&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;efi&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;canTouchEfiVariables&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; true&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;networking&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;hostName&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; &amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;hostname&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;&amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;span class=&quot;z-l-5 z-d-3&quot;&gt;  #&lt;/span&gt;&lt;span class=&quot;z-l-5 z-d-3&quot;&gt; or any name you want&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;services&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;openssh&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;enable&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; true&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;p&gt;The rest (generate config, install, reboot) stays exactly the same.&lt;/p&gt;
+&lt;hr /&gt;
+&lt;h4 id=&quot;some-extra-options-you-should-sorta-edit&quot;&gt;Some extra options you should sorta edit&lt;/h4&gt;
+&lt;ol&gt;
+&lt;li&gt;set time zone&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;nix&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;time&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;timeZone&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; &amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;Asia/Kolkata&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;&amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;
+&lt;ol start=&quot;2&quot;&gt;
+&lt;li&gt;setup locale&lt;/li&gt;
+&lt;/ol&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;nix&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;i18n&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;defaultLocale&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; &amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;en_US.UTF-8&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;&amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;h4 id=&quot;user-adding&quot;&gt;User adding&lt;/h4&gt;
+&lt;pre class=&quot;giallo z-l-code z-d-code&quot; &gt;&lt;code data-lang=&quot;nix&quot;&gt;&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;users&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;users&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt;.&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;lordofwizard&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt; =&lt;/span&gt;&lt;span&gt; {&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;	isNormalUser&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-1 z-d-4&quot;&gt; true&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;	extraGroups&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt; =&lt;/span&gt;&lt;span&gt; [&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt; &amp;quot;&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;wheel&lt;/span&gt;&lt;span class=&quot;z-l-2 z-d-6&quot;&gt;&amp;quot;&lt;/span&gt;&lt;span&gt; ]&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-6 z-d-7&quot;&gt;	packages&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt; =&lt;/span&gt;&lt;span class=&quot;z-l-8 z-d-10&quot;&gt; with&lt;/span&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt; pkgs&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;span&gt; [&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;		tree&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span class=&quot;z-l-9 z-d-12&quot;&gt;		htop&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;	]&lt;/span&gt;&lt;span&gt;;&lt;/span&gt;&lt;/span&gt;
+&lt;span class=&quot;giallo-l&quot;&gt;&lt;span&gt;}&lt;/span&gt;&lt;span class=&quot;z-l-7 z-l-i z-d-11 z-d-i&quot;&gt;;&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>We live in a attention economy</title>
+        <published>2025-10-06T00:00:00+00:00</published>
+        <updated>2025-10-06T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lordofwizard.com/posts/we-live-in-a-attention-economy/"/>
+        <id>https://lordofwizard.com/posts/we-live-in-a-attention-economy/</id>
+        
+        <content type="html" xml:base="https://lordofwizard.com/posts/we-live-in-a-attention-economy/">&lt;p&gt;&lt;img src=&quot;/img/social-doomer.webp&quot; alt=&quot;doomer&quot; /&gt;&lt;/p&gt;
+&lt;p&gt;So first lets focus on what a economy is, &quot;An economy is an area of the production, distribution and trade, as well as consumption of goods and services&quot;. So how is our Attention is thing that can be monitized on?&lt;/p&gt;
+&lt;h3 id=&quot;some-observations-i-guess&quot;&gt;Some observations I guess&lt;/h3&gt;
+&lt;p&gt;When you really think about it, we as people without thinking about it spend a good amount of our valuable time on social media, where companies like meta have their most apps. Come to think of it, most of us have never ever paid a single penny on any of these sites to be on the platform. So why and how are these companies are one of the most biggest companies in the world?&lt;br /&gt;
+On paper we are being sold the idea of &quot;We connect the world&quot; but what is being hidden is, we are the product.&lt;/p&gt;
+&lt;p&gt;I was scrolling Instagram few months ago, and suddenly I thought lets run a simple experiement, think of the last 5 reels you have watched. I could remember the previous one, but before that. POOFF I couldn&#39;t remember shit. Aint that crazyy!?&lt;/p&gt;
+&lt;p&gt;So as I was using the app, I could relate that this app is sorta designed to make me spend my most amount of time on it! and I came to this conclusition because of a certain game I was heavily addicted to called Balatro (It&#39;s a poker+rougelike game).&lt;br /&gt;
+Everytime I refreshed the page, this is like the slot mechanic we have in casino&#39;s. But it&#39;s more crazy because our social aspect is a buff that&#39;s attached with this system.&lt;/p&gt;
+&lt;p&gt;Posting something simple as just a quote from a random scene from my favorite tv show (Mad Men) and watching people go crazy over &lt;em&gt;my&lt;/em&gt; post in comments was a crazy feeling. and trust me I did this multiple times, and it felt good. But I started observing how my mind was getting kicks through this similar to getting those fire scores in balatro.&lt;/p&gt;
+&lt;h3 id=&quot;engagement-is-addictive-drug&quot;&gt;Engagement is addictive drug&lt;/h3&gt;
+&lt;p&gt;The more I engaged, the more I craved that little hit in the balls. a like, a comment, a share. It&#39;s wild how something so small can hijack your brain. And before you know it, you&#39;re checking your phone every five minutes like a lab rat waiting for a pellet. The app learns what keeps you coming back, and it feeds it to you in just the right doses enough novelty, enough validation, enough emotion to keep you hooked but not full. That’s when I realized: in this economy, attention isn’t just valuable it’s everything. And we&#39;re giving it away for free, one fuggin scroll at a time.&lt;/p&gt;
+&lt;h3 id=&quot;reclaiming-attention-is-reclaiming-freedom&quot;&gt;Reclaiming Attention is Reclaiming Freedom&lt;/h3&gt;
+&lt;p&gt;Cal Newport in Digital Minimalism talks about how our attention has become fragmented split into microseconds of stimulation. He says that constant lowquality engagement destroys our ability to focus deeply(ur shorts, reels, and constant twitter / x refresh), to be bored, and to reflect. What’s scary is that we didn’t consciously choose this trade. The convenience, the connection, the entertainment they all came at the hidden cost of our mental clarity. Newport argues that to live well, we must treat our attention like a scarce resource — to spend it only on things that align with our values, not on endless feeds designed to exploit our impulses.&lt;/p&gt;
+&lt;h3 id=&quot;choosing-depth-over-noise&quot;&gt;Choosing Depth over Noise&lt;/h3&gt;
+&lt;p&gt;When you unplug, even for a short while, something strange happens silence stops feeling awkward. You start thinking again, reading slowly, walking without music, or just existing without needing to “post” it. Newport calls this a return to “deep living.” It’s not about rejecting technology; it’s about using it with purpose. Once you begin curating what deserves your time conversations, books, projects, or real-world interactions you start noticing how shallow most digital noise really is. You realize that your attention isn’t just being stolen it’s being fuckin auctioned off mate. And every moment you reclaim is a small act of rebellion. Control waht you consume, take it in your own hands. It can be as small as, not letting algorithms design whatchu consume. Build systems that works for you.&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tools that i use and why?</title>
+        <published>2025-08-23T00:00:00+00:00</published>
+        <updated>2025-08-23T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lordofwizard.com/posts/techbuzz/tools-i-use/"/>
+        <id>https://lordofwizard.com/posts/techbuzz/tools-i-use/</id>
+        
+        <content type="html" xml:base="https://lordofwizard.com/posts/techbuzz/tools-i-use/">&lt;h1 id=&quot;tech-i-use&quot;&gt;Tech I Use&lt;/h1&gt;
+&lt;hr /&gt;
+&lt;h2 id=&quot;nix&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://nixos.org&quot;&gt;nix&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Cause I hate myself. No I use nix cause of the ability to cache different environments. At the time of writing this I am not a pro nix user I have tried, flakes, and home manager and stuff. I still have some time to get in deep init.&lt;br /&gt;
+So far I am loving nix, especially the reproducibility.&lt;/p&gt;
+&lt;h2 id=&quot;arch-linux&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://archlinux.org/&quot;&gt;Arch Linux&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;I run Arch because it just &lt;em&gt;makes sense&lt;/em&gt;. The &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://facebook.github.io/zstd/&quot;&gt;zstd&lt;/a&gt; compression for packages is blazing fast, and of course the &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://aur.archlinux.org&quot;&gt;AUR&lt;/a&gt; is basically cheating — anything you could possibly want, someone’s already packaged. Rolling release, minimal, zero fluff.&lt;/p&gt;
+&lt;h2 id=&quot;neovim&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://neovim.io/&quot;&gt;Neovim&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;No plugin zoo, no 200-line config. Just a single &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://neovim.io/doc/user/lua-guide.html&quot;&gt;&lt;code&gt;init.lua&lt;/code&gt;&lt;/a&gt; with ~10–20 sane defaults. I stick to built-in motions and keymaps (because &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://duckduckgo.com&quot;&gt;search engines exist&lt;/a&gt;), which keeps it minimal, fast, and frictionless.&lt;/p&gt;
+&lt;h2 id=&quot;tmux&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://github.com/tmux/tmux/wiki&quot;&gt;tmux&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Simple. Consistent. Indispensable. I use it to spin up apps on a server and let them live in the background forever. Detach, reattach, never worry about killing something by mistake.&lt;/p&gt;
+&lt;h2 id=&quot;alacritty&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://alacritty.org/&quot;&gt;Alacritty&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;GPU-rendered terminal that just flies. No tabs, no bloat, no distractions — just raw speed.&lt;/p&gt;
+&lt;h2 id=&quot;hmcl-hello-minecraft-launcher&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://hmcl.huangyuhui.net/&quot;&gt;HMCL (Hello Minecraft! Launcher)&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;The most no-bullshit Minecraft launcher I’ve found. Offline-friendly, lightweight, and skips all the unnecessary crap.&lt;/p&gt;
+&lt;h2 id=&quot;brave&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://brave.com/&quot;&gt;Brave&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Think of it as &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://www.mozilla.org/firefox/&quot;&gt;Firefox&lt;/a&gt; with &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://www.chromium.org/Home/&quot;&gt;Chromium&lt;/a&gt; compatibility when you &lt;em&gt;need&lt;/em&gt; it. Built-in &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://github.com/brave/adblock-rust&quot;&gt;adblocking&lt;/a&gt;, but I nuke the sponsored newsfeed and other cruft. Fast, functional, and gets out of the way.&lt;/p&gt;
+&lt;h2 id=&quot;obsidian-syncthing&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://obsidian.md/&quot;&gt;Obsidian&lt;/a&gt; + &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://syncthing.net/&quot;&gt;Syncthing&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;Obsidian is my second brain. I use the &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://fortelabs.com/blog/para/&quot;&gt;PARA method&lt;/a&gt; with some extra folders (&lt;code&gt;new_cache/&lt;/code&gt; + daily notes). Local-first, markdown-based, extensible. Syncthing does the syncing magic across devices — zero cloud lock-in.&lt;/p&gt;
+&lt;h2 id=&quot;calibre&quot;&gt;&lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://calibre-ebook.com/&quot;&gt;Calibre&lt;/a&gt;&lt;/h2&gt;
+&lt;p&gt;The best way to manage and push ebooks to my &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://www.amazon.com/kindle-dbs/fd/kcp&quot;&gt;Kindle&lt;/a&gt;. Grab something from &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://z-lib.is/&quot;&gt;Z-Library&lt;/a&gt; and it’s on the device in seconds.&lt;/p&gt;
+</content>
+        
+    </entry>
+    <entry xml:lang="en">
+        <title>Tech That I use</title>
+        <published>2025-01-31T00:00:00+00:00</published>
+        <updated>2025-01-31T00:00:00+00:00</updated>
+        
+        <author>
+          <name>Unknown</name>
+        </author>
+        
+        <link rel="alternate" type="text/html" href="https://lordofwizard.com/posts/techbuzz/tech-i-use/"/>
+        <id>https://lordofwizard.com/posts/techbuzz/tech-i-use/</id>
+        
+        <content type="html" xml:base="https://lordofwizard.com/posts/techbuzz/tech-i-use/">&lt;h3 id=&quot;personal-laptop&quot;&gt;Personal Laptop&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Model&lt;/strong&gt;: Lenovo IdeaPad Pro 5i (2024) Ultra 9 185H&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;CPU&lt;/strong&gt;: Intel Core Ultra 9 185H (16C/22T, up to 5.1 GHz)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RAM&lt;/strong&gt;: 32 GB LPDDR5x-7467 (soldered)&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Storage&lt;/strong&gt;: 1 TB PCIe 4.0 NVMe SSD&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OS&lt;/strong&gt;: &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://archlinux.org&quot;&gt;Arch Linux&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;secondary-monitor&quot;&gt;Secondary Monitor&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Model&lt;/strong&gt;: LG 22-inch (55.88 cm) Full HD IPS Monitor&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Display&lt;/strong&gt;: 1920×1080, IPS panel, slim bezel design&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;other-devices&quot;&gt;Other Devices&lt;/h3&gt;
+&lt;h4 id=&quot;e-reader&quot;&gt;E Reader&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Model&lt;/strong&gt;: Kindle (11th Gen, 2022 – “All-New”)&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h4 id=&quot;phone&quot;&gt;Phone&lt;/h4&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Model&lt;/strong&gt;: Samsung Galaxy M52 5G&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;tinkering-laptop&quot;&gt;Tinkering Laptop&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;Model&lt;/strong&gt;: Lenovo 3000 C200&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Specs&lt;/strong&gt;: Intel Core Duo / 1 GB RAM, 80 GB HDD, 15.4&quot; display&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;desktop-streaming-pc&quot;&gt;Desktop / Streaming Pc&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;CPU&lt;/strong&gt;: Intel Core i3 7100&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;GPU&lt;/strong&gt;: Gigabyte G1 Gaming Redeon RX 570 4gb&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RAM&lt;/strong&gt;: 8GB 2133 Mhz DDR4 Ram&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Storage&lt;/strong&gt; : 4tb (multiple drives) Western Digital 7200rpm Hard Drives.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OS&lt;/strong&gt;: &lt;a rel=&quot;nofollow noreferrer external&quot; href=&quot;https://archlinux.org&quot;&gt;Arch Linux&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;h3 id=&quot;vps&quot;&gt;VPS&lt;/h3&gt;
+&lt;ul&gt;
+&lt;li&gt;&lt;strong&gt;CPU&lt;/strong&gt;: Amphere 8 cores 8 threads&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RAM&lt;/strong&gt;: 24 Gig&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;OS&lt;/strong&gt;: Ubuntu Server 24.04 LTS&lt;/li&gt;
+&lt;/ul&gt;
+</content>
+        
+    </entry>
+</feed>

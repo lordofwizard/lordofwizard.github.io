@@ -1,0 +1,86 @@
+Show pictures belong to their copyright holders. Cropped for this site.
+
+blue-lock/a: tvmaze.com, episode 2x14
+blue-lock/b: tvmaze.com, episode 1x1
+blue-lock/hero: https://wallhaven.cc/w/jxk9qp
+blue-lock/portrait: tvmaze.com
+breaking-bad/a: tvmaze.com, episode 3x10
+breaking-bad/b: tvmaze.com, episode 5x14
+breaking-bad/hero: tvmaze.com, episode 1x1
+breaking-bad/portrait: breakingbad.fandom.com, File:BB-S5B-Walt-590.jpg
+classroom-of-the-elite/a: tvmaze.com, episode 1x1
+classroom-of-the-elite/b: tvmaze.com, episode 4x1
+classroom-of-the-elite/hero: you-zitsu.fandom.com, File:Episode 012-07.jpg
+classroom-of-the-elite/portrait: tvmaze.com, episode 2x7
+dark/a: tvmaze.com, episode 1x1
+dark/b: dark-netflix.fandom.com, File:1x10 0072 AcrossTime.jpg
+dark/hero: dark-netflix.fandom.com, File:1x07 0028 JonasRain.jpg
+dark/portrait: tvmaze.com, episode 3x1
+game-of-thrones/a: tvmaze.com, episode 4x4
+game-of-thrones/b: tvmaze.com, episode 3x3
+game-of-thrones/feature: gameofthrones.fandom.com, File:610 Jaime Throne Room.png
+game-of-thrones/feature-1: gameofthrones.fandom.com, File:Brienne Owns Jaime.jpg
+game-of-thrones/feature-2: tvmaze.com, episode 4x1
+game-of-thrones/hero: gameofthrones.fandom.com, File:704 Battle of Tumbleton 11.png
+game-of-thrones/portrait: https://wallhaven.cc/w/4yk9zd
+house-of-cards/a: tvmaze.com, episode 5x1
+house-of-cards/b: tvmaze.com, episode 3x1
+house-of-cards/hero: tvmaze.com, episode 2x1
+house-of-cards/portrait: houseofcards.fandom.com, File:Doug Portrait.png
+house-of-the-dragon/a: tvmaze.com, episode 1x1
+house-of-the-dragon/b: houseofthedragon.fandom.com, File:2x8 Daemon Targaryen Still 2.jpg
+house-of-the-dragon/hero: tvmaze.com, episode 1x3
+house-of-the-dragon/portrait: houseofthedragon.fandom.com, File:2x3 Daemon Targaryen Still 2.jpg
+mad-men/a: tvmaze.com, episode 6x13
+mad-men/b: tvmaze.com, episode 5x13
+mad-men/feature: tvmaze.com, episode 4x8
+mad-men/feature-1: madmen.fandom.com, File:Don learns the wheel.jpg
+mad-men/feature-2: https://wallhaven.cc/w/6dewp7
+mad-men/hero: tvmaze.com, episode 7x14
+mad-men/portrait: tvmaze.com, episode 7x1
+mr-robot/a: tvmaze.com, episode 4x7
+mr-robot/b: tvmaze.com, episode 1x10
+mr-robot/hero: tvmaze.com
+mr-robot/portrait: tvmaze.com
+rick-and-morty/a: tvmaze.com, episode 1x8
+rick-and-morty/b: tvmaze.com, episode 2x10
+rick-and-morty/hero: tvmaze.com, episode 5x10
+rick-and-morty/portrait: https://wallhaven.cc/w/n6rgrq
+sherlock/a: tvmaze.com, episode 3x2
+sherlock/b: tvmaze.com, episode 2x3
+sherlock/hero: tvmaze.com, episode 4x3
+sherlock/portrait: tvmaze.com, episode 3x3
+silicon-valley/a: tvmaze.com, episode 1x8
+silicon-valley/b: tvmaze.com, episode 5x5
+silicon-valley/hero: tvmaze.com, episode 4x10
+silicon-valley/portrait: tvmaze.com, episode 3x9
+steins-gate/a: tvmaze.com, episode 1x24
+steins-gate/b: https://wallhaven.cc/w/m9zvqk
+steins-gate/hero: tvmaze.com, episode 1x1
+steins-gate/portrait: https://wallhaven.cc/w/7613y9
+suits/a: tvmaze.com, episode 2x10
+suits/b: suits.fandom.com, File:Louis Litt - Senior Partner.png
+suits/hero: tvmaze.com, episode 1x12
+suits/portrait: tvmaze.com
+the-big-bang-theory/a: tvmaze.com, episode 11x24
+the-big-bang-theory/b: tvmaze.com, episode 5x24
+the-big-bang-theory/hero: tvmaze.com, episode 12x24
+the-big-bang-theory/portrait: https://wallhaven.cc/w/0plwpe
+the-last-kingdom/a: tvmaze.com, episode 5x9
+the-last-kingdom/b: thelastkingdom.fandom.com, File:Season one Alfred.png
+the-last-kingdom/hero: tvmaze.com, episode 3x10
+the-last-kingdom/portrait: tvmaze.com
+true-detective/a: tvmaze.com, episode 1x1
+true-detective/b: tvmaze.com, episode 1x7
+true-detective/hero: https://wallhaven.cc/w/48l9eo
+true-detective/portrait: tvmaze.com, episode 1x8
+vikings/a: tvmaze.com, episode 3x4
+vikings/b: tvmaze.com, episode 4x14
+vikings/hero: tvmaze.com, episode 4x15
+vikings/portrait: tvmaze.com
+yellowstone/a: tvmaze.com, episode 3x10
+yellowstone/b: tvmaze.com, episode 4x1
+yellowstone/hero: tvmaze.com, episode 1x1
+yellowstone/portrait: tvmaze.com, episode 2x10
+
+mad-men/letter: my own photograph

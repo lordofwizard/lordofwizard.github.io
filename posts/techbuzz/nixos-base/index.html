@@ -1,0 +1,346 @@
+<!doctype html>
+<html lang="en">
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="
+(for legacy bios only)
+
+Download the iso from this link
+now it&#39;s time to partition stuff
+
+Partition table should be like this yo
+DeviceMount PointTypeFilesyste…">
+  <title>My NixOS Basic no bs bare install guide</title>
+  <link rel="icon" href="https://lordofwizard.com/img/favicon.ico">
+  <link rel="canonical" href="https://lordofwizard.com/posts/techbuzz/nixos-base/">
+  <meta property="og:site_name" content="LordOfWizard&#39;s Blog">
+  <meta property="og:title" content="My NixOS Basic no bs bare install guide">
+  <meta property="og:description" content="
+(for legacy bios only)
+
+Download the iso from this link
+now it&#39;s time to partition stuff
+
+Partition table should be like this yo
+DeviceMount PointTypeFilesyste…">
+  <meta property="og:url" content="https://lordofwizard.com/posts/techbuzz/nixos-base/">
+  <meta property="og:image" content="https://lordofwizard.com/img/nixgirl.webp">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#3d4842">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="https://lordofwizard.com/fonts/old-standard-tt-regular.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="https://lordofwizard.com/fonts/old-standard-tt-bold.woff2"><link rel="preload" as="font" type="font/woff2" crossorigin href="https://lordofwizard.com/fonts/unifraktur-cook-bold.woff2">
+  <link rel="stylesheet" href="https://lordofwizard.com/style.css">
+  <link rel="stylesheet" href="https://lordofwizard.com/paper.css">
+  <link rel="alternate" type="application/atom+xml" title="LordOfWizard&#39;s Blog" href="https://lordofwizard.com/posts/atom.xml">
+  <script>
+    // Runs before first paint: the lamp must not flicker, and the page turn needs its direction.
+    window.readLamp = () => { try { document.documentElement.classList.toggle("lamp", localStorage.getItem("lamp") === "on"); } catch (e) {} };
+    readLamp();
+    window.paperOrder = ["/posts", "/posts/techbuzz", "/recreations", "/library", "/films", "/shows", "/videos", "/games", "/puzzle", "/about"];
+  </script>
+  <script src="https://lordofwizard.com/turn.js"></script>
+  <link rel="expect" href="#main" blocking="render">
+  <script type="speculationrules">{"prefetch":[{"urls":["/recreations/","/posts/"],"eagerness":"immediate"},{"where":{"href_matches":"/*"},"eagerness":"moderate"}]}</script>
+  
+</head>
+<body class=" stock-blueprint next-news">
+<a class="skip-link" href="#main">Skip to the page</a>
+<div class="sheet-edge sheet-edge-top" aria-hidden="true"></div>
+<div class="paper-sheet">
+  
+  
+  
+
+  <header id="header">
+    <div class="edition-line">
+      <span>Page 3</span>
+      <time data-today datetime="2025-11-20">Latest story: November 20, 2025</time>
+      <div class="edition-tools">
+        <a href="https://lordofwizard.com/contents" data-find>Find</a>
+        <a href="https://lordofwizard.com/clippings" data-clip-tray>Clippings<b data-clip-count hidden></b></a>
+        <button type="button" data-lamp aria-pressed="false" hidden>Reading lamp</button>
+        <a href="https://lordofwizard.com/posts/atom.xml">RSS</a>
+      </div>
+    </div>
+
+    <div class="masthead">
+      <div class="ear ear-moon" data-moon hidden>
+        <span class="moon" aria-hidden="true"></span>
+        <p><strong data-moon-name></strong><span>Tonight's moon</span></p>
+      </div>
+      <a class="brand" href="https://lordofwizard.com">
+        <span class="brand-name">LordOfWizard</span>
+        <p>also known as Advait Pandharpurkar</p>
+      </a>
+      <div class="ear ear-price">
+        <p><strong>Price</strong><span>Your full attention</span></p>
+      </div>
+    </div>
+
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="https://lordofwizard.com">Front page</a>
+      
+        <a href="https://lordofwizard.com/posts">Writing</a>
+      
+        <a href="https://lordofwizard.com/posts/techbuzz" aria-current="true">TechBuzz</a>
+      
+        <a href="https://lordofwizard.com/recreations">Recreations</a>
+      
+        <a href="https://lordofwizard.com/videos">Videos</a>
+      
+        <a href="https://lordofwizard.com/games">Games</a>
+      
+        <a href="https://lordofwizard.com/puzzle">Crossword</a>
+      
+        <a href="https://lordofwizard.com/about">About</a>
+      
+    </nav>
+    
+    
+  </header>
+
+  <main id="main" class="layout-full">
+    
+    <div class="page-content">
+      
+  
+  
+  <article class="prose article-sheet" data-clip="/posts/techbuzz/nixos-base/" data-clip-title="My NixOS Basic no bs bare install guide" data-clip-kind="Story">
+    <nav class="article-toolbar" aria-label="Article tools">
+      <a class="back-link" href="https://lordofwizard.com/posts/techbuzz">Back to TechBuzz</a>
+      <span class="toolbar-actions"><button class="clip-button" type="button" data-clip-it hidden>Cut out</button><button type="button" data-type="-1" aria-label="Smaller text" hidden>A−</button><button type="button" data-type="1" aria-label="Larger text" hidden>A+</button><button type="button" data-share hidden>Copy link</button><button type="button" data-print-page>Print</button></span>
+    </nav>
+    <header class="article-heading">
+      <p class="story-kicker">TechBuzz</p>
+      <h1>My NixOS Basic no bs bare install guide</h1>
+      <p class="post-meta">
+        <span>By LordOfWizard</span>
+        <time datetime="2025-10-10">October 10, 2025</time>
+        <span>1 min read</span>
+        
+          <span class="tags">
+            
+              <a href="https://lordofwizard.com/tags/technology">#Technology</a>
+            
+              <a href="https://lordofwizard.com/tags/knowledge">#Knowledge</a>
+            
+              <a href="https://lordofwizard.com/tags/nix">#Nix</a>
+            
+              <a href="https://lordofwizard.com/tags/home-manager">#Home Manager</a>
+            
+              <a href="https://lordofwizard.com/tags/git">#Git</a>
+            
+          </span>
+        
+      </p>
+    </header>
+    <p class="pick-up" data-pick-up hidden><button type="button">Pick up where you left off</button></p>
+    
+    <div class="story-layout">
+    <div class="article-body" data-story>
+      <p><img src="/img/nixgirl.webp" alt="nixgirl" />
+(for legacy bios only)</p>
+<ol>
+<li>Download the iso from <a rel="nofollow noreferrer external" href="https://nixos.org/download/">this link</a></li>
+<li>now it's time to partition stuff</li>
+</ol>
+<h2 id="partition-table-should-be-like-this-yo">Partition table should be like this yo</h2>
+<table><thead><tr><th>Device</th><th>Mount Point</th><th>Type</th><th>Filesystem</th></tr></thead><tbody>
+<tr><td><code>/dev/vda1</code></td><td><code>/boot</code></td><td>boot partition</td><td>ext4</td></tr>
+<tr><td><code>/dev/vda2</code></td><td>swap</td><td>swap</td><td>swap</td></tr>
+<tr><td><code>/dev/vda3</code></td><td><code>/</code></td><td>root</td><td>ext4</td></tr>
+<tr><td><code>note this is on a qemu system so beware, change partition names according to your need</code></td><td></td><td></td><td></td></tr>
+</tbody></table>
+<ol start="3">
+<li>format the partitions</li>
+</ol>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="shellscript"><span class="giallo-l"><span class="z-l-6 z-d-7">mkfs.ext4</span><span class="z-l-2 z-d-6"> /dev/vda1</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">mkswap</span><span class="z-l-2 z-d-6"> /dev/vda2</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">mkfs.ext4</span><span class="z-l-2 z-d-6"> /dev/vda3</span></span></code></pre>
+<ol start="4">
+<li>Mount these sons of Bits</li>
+</ol>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="shellscript"><span class="giallo-l"><span class="z-l-6 z-d-7">mount</span><span class="z-l-2 z-d-6"> /dev/vda3</span><span class="z-l-2 z-d-6"> /mnt</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">mkdir</span><span class="z-l-2 z-d-6"> /mnt/boot</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">mount</span><span class="z-l-2 z-d-6"> /dev/vda1</span><span class="z-l-2 z-d-6"> /mnt/boot</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">swapon</span><span class="z-l-2 z-d-6"> /dev/vda2</span></span></code></pre>
+<ol start="5">
+<li>generate the god damn configuration</li>
+</ol>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="shellscript"><span class="giallo-l"><span class="z-l-6 z-d-7">nixos-generate-config</span><span class="z-l-1 z-d-4"> -</span><span class="z-l-1 z-d-4">-root</span><span class="z-l-2 z-d-6"> /mnt</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">vim</span><span class="z-l-2 z-d-6"> /mnt/etc/nixos/configuration.nix</span></span></code></pre>
+<ol start="6">
+<li>Now change these follwing options i guess.</li>
+</ol>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="nix"><span class="giallo-l"><span class="z-l-9 z-d-12">boot</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">loader</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">grub</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">enable</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-1 z-d-4"> true</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span></span>
+<span class="giallo-l"><span class="z-l-9 z-d-12">boot</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">loader</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">grub</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">device</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-2 z-d-6"> &quot;</span><span class="z-l-2 z-d-6">/dev/vda</span><span class="z-l-2 z-d-6">&quot;</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span><span class="z-l-5 z-d-3">  #</span><span class="z-l-5 z-d-3"> not /dev/vda1</span></span>
+<span class="giallo-l"><span class="z-l-9 z-d-12">networking</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">hostName</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-2 z-d-6"> &quot;</span><span class="z-l-2 z-d-6">hostname</span><span class="z-l-2 z-d-6">&quot;</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span><span class="z-l-5 z-d-3">  #</span><span class="z-l-5 z-d-3"> or any name you want</span></span>
+<span class="giallo-l"><span class="z-l-9 z-d-12">services</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">openssh</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">enable</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-1 z-d-4"> true</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span></span></code></pre>
+<ol start="7">
+<li>then install using this command</li>
+</ol>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="plain"><span class="giallo-l"><span>nixos-install</span></span></code></pre>
+<ol start="8">
+<li>it should be done then reboot using <code>reboot</code> lol.</li>
+</ol>
+<hr />
+<h2 id="for-uefi-systems-additional-instructions">For UEFI systems (additional instructions)</h2>
+<p>If you're on a UEFI system instead of legacy BIOS, here's what changes:</p>
+<h3 id="partition-table-for-uefi">Partition table for UEFI</h3>
+<table><thead><tr><th>Device</th><th>Mount Point</th><th>Type</th><th>Filesystem</th></tr></thead><tbody>
+<tr><td><code>/dev/vda1</code></td><td><code>/boot</code></td><td>EFI System Partition</td><td>vfat</td></tr>
+<tr><td><code>/dev/vda2</code></td><td>swap</td><td>swap</td><td>swap</td></tr>
+<tr><td><code>/dev/vda3</code></td><td><code>/</code></td><td>root</td><td>ext4</td></tr>
+</tbody></table>
+<h3 id="format-partitions-for-uefi">Format partitions for UEFI</h3>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="shellscript"><span class="giallo-l"><span class="z-l-6 z-d-7">mkfs.vfat</span><span class="z-l-1 z-d-4"> -</span><span class="z-l-1 z-d-4">F</span><span class="z-l-1 z-d-4"> 32</span><span class="z-l-2 z-d-6"> /dev/vda1</span><span class="z-l-5 z-d-3">  #</span><span class="z-l-5 z-d-3"> EFI partition needs vfat</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">mkswap</span><span class="z-l-2 z-d-6"> /dev/vda2</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">mkfs.ext4</span><span class="z-l-2 z-d-6"> /dev/vda3</span></span></code></pre><h3 id="mount-stays-the-same">Mount stays the same</h3>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="shellscript"><span class="giallo-l"><span class="z-l-6 z-d-7">mount</span><span class="z-l-2 z-d-6"> /dev/vda3</span><span class="z-l-2 z-d-6"> /mnt</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">mkdir</span><span class="z-l-2 z-d-6"> /mnt/boot</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">mount</span><span class="z-l-2 z-d-6"> /dev/vda1</span><span class="z-l-2 z-d-6"> /mnt/boot</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">swapon</span><span class="z-l-2 z-d-6"> /dev/vda2</span></span></code></pre><h3 id="configuration-changes-for-uefi">Configuration changes for UEFI</h3>
+<p>Instead of GRUB on legacy BIOS, use systemd-boot:</p>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="nix"><span class="giallo-l"><span class="z-l-9 z-d-12">boot</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">loader</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">systemd-boot</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">enable</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-1 z-d-4"> true</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span></span>
+<span class="giallo-l"><span class="z-l-9 z-d-12">boot</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">loader</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">efi</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">canTouchEfiVariables</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-1 z-d-4"> true</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span></span>
+<span class="giallo-l"><span class="z-l-9 z-d-12">networking</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">hostName</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-2 z-d-6"> &quot;</span><span class="z-l-2 z-d-6">hostname</span><span class="z-l-2 z-d-6">&quot;</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span><span class="z-l-5 z-d-3">  #</span><span class="z-l-5 z-d-3"> or any name you want</span></span>
+<span class="giallo-l"><span class="z-l-9 z-d-12">services</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">openssh</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">enable</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-1 z-d-4"> true</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span></span></code></pre>
+<p>The rest (generate config, install, reboot) stays exactly the same.</p>
+<hr />
+<h4 id="some-extra-options-you-should-sorta-edit">Some extra options you should sorta edit</h4>
+<ol>
+<li>set time zone</li>
+</ol>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="nix"><span class="giallo-l"><span class="z-l-9 z-d-12">time</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">timeZone</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-2 z-d-6"> &quot;</span><span class="z-l-2 z-d-6">Asia/Kolkata</span><span class="z-l-2 z-d-6">&quot;</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span></span></code></pre>
+<ol start="2">
+<li>setup locale</li>
+</ol>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="nix"><span class="giallo-l"><span class="z-l-9 z-d-12">i18n</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">defaultLocale</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span class="z-l-2 z-d-6"> &quot;</span><span class="z-l-2 z-d-6">en_US.UTF-8</span><span class="z-l-2 z-d-6">&quot;</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span></span></code></pre><h4 id="user-adding">User adding</h4>
+<pre class="giallo z-l-code z-d-code" ><code data-lang="nix"><span class="giallo-l"><span class="z-l-9 z-d-12">users</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">users</span><span class="z-l-8 z-d-10">.</span><span class="z-l-9 z-d-12">lordofwizard</span><span class="z-l-7 z-l-i z-d-11 z-d-i"> =</span><span> {</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">	isNormalUser</span><span class="z-l-8 z-d-10"> =</span><span class="z-l-1 z-d-4"> true</span><span>;</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">	extraGroups</span><span class="z-l-8 z-d-10"> =</span><span> [</span><span class="z-l-2 z-d-6"> &quot;</span><span class="z-l-2 z-d-6">wheel</span><span class="z-l-2 z-d-6">&quot;</span><span> ]</span><span>;</span></span>
+<span class="giallo-l"><span class="z-l-6 z-d-7">	packages</span><span class="z-l-8 z-d-10"> =</span><span class="z-l-8 z-d-10"> with</span><span class="z-l-9 z-d-12"> pkgs</span><span>;</span><span> [</span></span>
+<span class="giallo-l"><span class="z-l-9 z-d-12">		tree</span></span>
+<span class="giallo-l"><span class="z-l-9 z-d-12">		htop</span></span>
+<span class="giallo-l"><span>	]</span><span>;</span></span>
+<span class="giallo-l"><span>}</span><span class="z-l-7 z-l-i z-d-11 z-d-i">;</span></span></code></pre>
+    </div>
+    <aside class="story-rail" aria-label="About this story">
+      <section><h2>Particulars</h2><dl><div><dt>Printed</dt><dd>10 Oct 2025</dd></div><div><dt>Words</dt><dd>197</dd></div><div><dt>Reading</dt><dd>1 min</dd></div></dl></section>
+      <section><h2>Filed under</h2><ul><li><a href="https://lordofwizard.com/tags/technology">Technology</a></li><li><a href="https://lordofwizard.com/tags/knowledge">Knowledge</a></li><li><a href="https://lordofwizard.com/tags/nix">Nix</a></li><li><a href="https://lordofwizard.com/tags/home-manager">Home Manager</a></li><li><a href="https://lordofwizard.com/tags/git">Git</a></li></ul></section>
+      <section><h2>Other stories</h2><ul><li><a href="https://lordofwizard.com/posts/karmabhoomi/">Karma Bhoomi</a></li><li><a href="https://lordofwizard.com/posts/we-live-in-a-attention-economy/">We live in a attention economy</a></li><li><a href="https://lordofwizard.com/posts/techbuzz/tools-i-use/">Tools that i use and why?</a></li><li><a href="https://lordofwizard.com/posts/techbuzz/tech-i-use/">Tech That I use</a></li></ul></section>
+    </aside>
+    </div>
+    <p class="end-mark"><a href="https://lordofwizard.com/posts/we-live-in-a-attention-economy/">Earlier: We live in a attention economy</a><a href="https://lordofwizard.com/posts/karmabhoomi/">Later: Karma Bhoomi</a></p>
+  </article>
+
+    </div>
+    
+  </main>
+  
+
+  <nav class="turn-strip" aria-label="Turn the page">
+    
+      <a rel="prev" data-turn="back" href="https://lordofwizard.com/posts"><span>Back to page 2</span><strong>Writing</strong></a>
+    
+    
+      <a rel="next" data-turn="forward" href="https://lordofwizard.com/recreations"><span>Turn to page 4</span><strong>Recreations</strong></a>
+    
+  </nav>
+
+  <section class="colophon" aria-label="About this paper">
+    <div><h2>LordOfWizard</h2><p>Written and edited by Advait Pandharpurkar in Pune. Built with Zola. Set in Old Standard, UnifrakturCook, Abril Fatface, League Gothic and Limelight.</p></div>
+    <div><h2>Pages</h2><ul><li><a href="https://lordofwizard.com/posts">Writing</a><span>2</span></li><li><a href="https://lordofwizard.com/posts/techbuzz">TechBuzz</a><span>3</span></li><li><a href="https://lordofwizard.com/recreations">Recreations</a><span>4</span></li><li><a href="https://lordofwizard.com/library">Books</a><span>5</span></li><li><a href="https://lordofwizard.com/films">Films</a><span>6</span></li><li><a href="https://lordofwizard.com/shows">Shows</a><span>7</span></li><li><a href="https://lordofwizard.com/videos">Videos</a><span>8</span></li><li><a href="https://lordofwizard.com/games">Games</a><span>9</span></li><li><a href="https://lordofwizard.com/puzzle">Crossword</a><span>10</span></li><li><a href="https://lordofwizard.com/about">About</a><span>11</span></li></ul></div>
+    <div><h2>Latest stories</h2><ul><li><a href="https://lordofwizard.com/posts/karmabhoomi/">Karma Bhoomi</a></li><li><a href="https://lordofwizard.com/posts/techbuzz/nixos-base/">My NixOS Basic no bs bare install guide</a></li><li><a href="https://lordofwizard.com/posts/we-live-in-a-attention-economy/">We live in a attention economy</a></li><li><a href="https://lordofwizard.com/posts/techbuzz/tools-i-use/">Tools that i use and why?</a></li></ul></div>
+  </section>
+
+  <footer id="footer">
+    <span>© 2026 Advait Pandharpurkar</span>
+    <a href="#header">Top of the page</a>
+    <a href="https://lordofwizard.com/contents">Contents</a>
+    <button class="key-hint" type="button" data-help hidden>Keyboard shortcuts</button>
+    <a href="https://lordofwizard.com/posts/atom.xml">RSS</a>
+  </footer>
+</div>
+<div class="sheet-edge sheet-edge-bottom" aria-hidden="true"></div>
+<div class="leaf" aria-hidden="true"></div>
+<div class="cast" aria-hidden="true"></div>
+
+  <a class="page-corner" href="https://lordofwizard.com/recreations" tabindex="-1" aria-hidden="true" draggable="false" data-corner>
+    <svg width="440" height="440" viewBox="0 0 440 440">
+      <defs>
+        <linearGradient id="curl" gradientUnits="userSpaceOnUse" x1="418" y1="414" x2="401" y2="391" data-curl>
+          <stop offset="0" stop-color="#000" stop-opacity=".34"/><stop offset=".14" stop-color="#000" stop-opacity=".1"/><stop offset=".36" stop-color="#fff" stop-opacity=".62"/><stop offset=".62" stop-color="#fff" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity=".16"/>
+        </linearGradient>
+        <linearGradient id="under" gradientUnits="userSpaceOnUse" x1="415" y1="420" x2="440" y2="440" data-under-shade>
+          <stop offset="0" stop-color="#000" stop-opacity=".5"/><stop offset=".6" stop-color="#000" stop-opacity=".12"/><stop offset="1" stop-color="#000" stop-opacity="0"/>
+        </linearGradient>
+        <filter id="soft" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="5"/></filter>
+      </defs>
+      <path class="corner-under" data-under d="M390 440Q418 423 440 400V440Z"/>
+      <path fill="url(#under)" data-under d="M390 440Q418 423 440 400V440Z"/>
+      <path class="corner-shadow" data-flap filter="url(#soft)" d="M390 440Q393 415 401 391Q420 393 440 400Q418 423 390 440Z"/>
+      <path class="corner-paper" data-flap d="M390 440Q393 415 401 391Q420 393 440 400Q418 423 390 440Z"/>
+      <path fill="url(#curl)" data-flap d="M390 440Q393 415 401 391Q420 393 440 400Q418 423 390 440Z"/>
+      <path class="corner-hit" data-hit d="M380 440V380H440V440Z"/>
+    </svg>
+  </a>
+
+<div class="ribbon" data-ribbon hidden aria-hidden="true"></div>
+<dialog class="card finder" data-finder aria-label="Find something in this paper">
+  <form method="dialog"><input type="search" placeholder="Title, author, director, subject" aria-label="Find" autocomplete="off" data-finder-input><button type="submit">Close</button></form>
+  <ul data-finder-list></ul>
+  <p><span data-finder-count></span><button type="button" data-random>Open at a random page</button></p>
+</dialog>
+<dialog class="card" data-help-card aria-labelledby="help-title">
+  <h2 id="help-title">Keyboard shortcuts</h2>
+  <dl><div><dt>Next page, previous page</dt><dd><kbd>→</kbd> <kbd>←</kbd></dd></div><div><dt>Find</dt><dd><kbd>/</kbd></dd></div><div><dt>Random page</dt><dd><kbd>R</kbd></dd></div><div><dt>Reading lamp</dt><dd><kbd>L</kbd></dd></div><div><dt>Clippings</dt><dd><kbd>C</kbd></dd></div><div><dt>This card</dt><dd><kbd>?</kbd></dd></div></dl>
+  <form method="dialog"><button type="submit">Close</button></form>
+</dialog>
+<div class="sr-only" role="status" data-announce></div>
+<script src="https://lordofwizard.com/paper.js" defer></script>
+
+</body>
+</html>

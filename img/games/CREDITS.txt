@@ -1,0 +1,198 @@
+Pictures on the games pages. The games, their logos and their artwork belong to their makers.
+
+assassins-creed-ii
+  hero: SteamGridDB, uploaded by yunix, https://www.steamgriddb.com/hero/2699
+  logo: SteamGridDB, uploaded by PADI99, https://www.steamgriddb.com/logo/163269
+  cover: SteamGridDB, uploaded by Gums, https://www.steamgriddb.com/grid/47433
+  a: Steam store, app 33230
+  b: Steam store, app 33230
+
+need-for-speed-most-wanted
+  hero: SteamGridDB, uploaded by jaybo21, https://www.steamgriddb.com/hero/98314
+  logo: SteamGridDB, uploaded by thatRdude, https://www.steamgriddb.com/logo/39063
+  cover: SteamGridDB, uploaded by SlavaInUkraine, https://www.steamgriddb.com/grid/132647
+  a: SteamGridDB, uploaded by iixCarbonxZz, https://www.steamgriddb.com/hero/10366
+  b: SteamGridDB, uploaded by Coal, https://www.steamgriddb.com/hero/137657
+
+celeste
+  hero: SteamGridDB, uploaded by Morente, https://www.steamgriddb.com/hero/6889
+  logo: SteamGridDB, uploaded by FlickrAV, https://www.steamgriddb.com/logo/2059
+  cover: SteamGridDB, uploaded by QuiGonJinnah, https://www.steamgriddb.com/grid/80200
+  a: Steam store, app 504230
+  b: Steam store, app 504230
+
+balatro
+  hero: SteamGridDB, uploaded by BigHungryChicken, https://www.steamgriddb.com/hero/103004
+  logo: SteamGridDB, uploaded by Januszato, https://www.steamgriddb.com/logo/106509
+  cover: SteamGridDB, uploaded by vivaria, https://www.steamgriddb.com/grid/516249
+  a: Steam store, app 2379780
+  b: Steam store, app 2379780
+
+plants-vs-zombies
+  hero: SteamGridDB, uploaded by Devin, https://www.steamgriddb.com/hero/165
+  logo: SteamGridDB, uploaded by Moofy, https://www.steamgriddb.com/logo/246
+  cover: SteamGridDB, uploaded by dstrapz, https://www.steamgriddb.com/grid/539153
+  a: Steam store, app 3590
+  b: Steam store, app 3590
+
+gta-san-andreas
+  hero: SteamGridDB, uploaded by TUFKAC, https://www.steamgriddb.com/hero/3740
+  logo: SteamGridDB, uploaded by Jib, https://www.steamgriddb.com/logo/1581
+  cover: SteamGridDB, uploaded by thatRdude, https://www.steamgriddb.com/grid/67088
+  a: Steam store, app 12120
+  b: Steam store, app 12120
+
+chess
+  hero: SteamGridDB, uploaded by AndyGun11, https://www.steamgriddb.com/hero/169165
+  logo: SteamGridDB, uploaded by Teenstoter, https://www.steamgriddb.com/logo/109832
+  cover: SteamGridDB, uploaded by Javido, https://www.steamgriddb.com/grid/167230
+  a: SteamGridDB, uploaded by Teenstoter, https://www.steamgriddb.com/hero/104040
+  b: SteamGridDB, uploaded by Javido, https://www.steamgriddb.com/hero/42933
+
+oxygen-not-included
+  hero: SteamGridDB, uploaded by resq2nick, https://www.steamgriddb.com/hero/34472
+  logo: SteamGridDB, uploaded by BigHungryChicken, https://www.steamgriddb.com/logo/48212
+  cover: SteamGridDB, uploaded by Maxine, https://www.steamgriddb.com/grid/101270
+  a: Steam store, app 457140
+  b: Steam store, app 457140
+
+assassins-creed-brotherhood
+  hero: SteamGridDB, uploaded by Jarvis, https://www.steamgriddb.com/hero/1313
+  logo: SteamGridDB, uploaded by QuiGonJinnah, https://www.steamgriddb.com/logo/1690
+  cover: SteamGridDB, uploaded by killsorei, https://www.steamgriddb.com/grid/108257
+  a: Steam store, app 48190
+  b: Steam store, app 48190
+
+assassins-creed-revelations
+  hero: SteamGridDB, uploaded by yunix, https://www.steamgriddb.com/hero/2700
+  logo: SteamGridDB, uploaded by EthanBB, https://www.steamgriddb.com/logo/2843
+  cover: SteamGridDB, uploaded by EthanBB, https://www.steamgriddb.com/grid/36908
+  a: Steam store, app 201870
+  b: Steam store, app 201870
+
+assassins-creed-iii-remastered
+  hero: SteamGridDB, uploaded by Morente, https://www.steamgriddb.com/hero/6608
+  logo: SteamGridDB, uploaded by TUFKAC, https://www.steamgriddb.com/logo/15074
+  cover: SteamGridDB, uploaded by Rixer97, https://www.steamgriddb.com/grid/126137
+  a: Steam store, app 911400
+  b: Steam store, app 911400
+
+assassins-creed-black-flag
+  hero: SteamGridDB, uploaded by yunix, https://www.steamgriddb.com/hero/2707
+  logo: SteamGridDB, uploaded by anth, https://www.steamgriddb.com/logo/104378
+  cover: SteamGridDB, uploaded by Rixer97, https://www.steamgriddb.com/grid/81689
+  a: Steam store, app 242050
+  b: Steam store, app 242050
+
+assassins-creed-unity
+  hero: SteamGridDB, uploaded by Krissmed, https://www.steamgriddb.com/hero/10999
+  logo: SteamGridDB, uploaded by r_dsgnd, https://www.steamgriddb.com/logo/148797
+  cover: SteamGridDB, uploaded by Halfaxa, https://www.steamgriddb.com/grid/73947
+  a: Steam store, app 289650
+  b: Steam store, app 289650
+
+gta-v
+  hero: SteamGridDB, uploaded by yunix, https://www.steamgriddb.com/hero/1380
+  logo: SteamGridDB, uploaded by Luckspeare, https://www.steamgriddb.com/logo/53615
+  cover: SteamGridDB, uploaded by Amadeo, https://www.steamgriddb.com/grid/195053
+  a: SteamGridDB, uploaded by MK, https://www.steamgriddb.com/hero/23905
+  b: SteamGridDB, uploaded by Skizzeh, https://www.steamgriddb.com/hero/19651
+
+gta-vice-city
+  hero: SteamGridDB, uploaded by Mugzy, https://www.steamgriddb.com/hero/18530
+  logo: SteamGridDB, uploaded by yst, https://www.steamgriddb.com/logo/24649
+  cover: SteamGridDB, uploaded by Maxine, https://www.steamgriddb.com/grid/164928
+  a: Steam store, app 12110
+  b: Steam store, app 12110
+
+gta-iii
+  hero: SteamGridDB, uploaded by TEPA6ANT, https://www.steamgriddb.com/hero/2536
+  logo: SteamGridDB, uploaded by yst, https://www.steamgriddb.com/logo/24648
+  cover: SteamGridDB, uploaded by Toadstein, https://www.steamgriddb.com/grid/233132
+  a: Steam store, app 12100
+  b: Steam store, app 12100
+
+slay-the-spire
+  hero: SteamGridDB, uploaded by dorski, https://www.steamgriddb.com/hero/133715
+  logo: SteamGridDB, uploaded by CluckenDip, https://www.steamgriddb.com/logo/53701
+  cover: SteamGridDB, uploaded by Neuropod, https://www.steamgriddb.com/grid/152221
+  a: Steam store, app 646570
+  b: Steam store, app 646570
+
+age-of-empires-ii
+  hero: SteamGridDB, uploaded by TheRabbit, https://www.steamgriddb.com/hero/34790
+  logo: SteamGridDB, uploaded by calculon559, https://www.steamgriddb.com/logo/15347
+  cover: SteamGridDB, uploaded by r_dsgnd, https://www.steamgriddb.com/grid/653313
+  a: Steam store, app 813780
+  b: Steam store, app 813780
+
+0-ad
+  hero: SteamGridDB, uploaded by Aquanautis, https://www.steamgriddb.com/hero/13758
+  logo: SteamGridDB, uploaded by Aquanautis, https://www.steamgriddb.com/logo/16224
+  cover: SteamGridDB, uploaded by r_dsgnd, https://www.steamgriddb.com/grid/890541
+  a: SteamGridDB, uploaded by Bigsmit19, https://www.steamgriddb.com/hero/139218
+  b: SteamGridDB, uploaded by Bigsmit19, https://www.steamgriddb.com/hero/139219
+
+stardew-valley
+  hero: SteamGridDB, uploaded by fuhai6, https://www.steamgriddb.com/hero/50827
+  logo: SteamGridDB, uploaded by r_dsgnd, https://www.steamgriddb.com/logo/165902
+  cover: SteamGridDB, uploaded by DIGGRID, https://www.steamgriddb.com/grid/118804
+  a: Steam store, app 413150
+  b: Steam store, app 413150
+
+disco-elysium
+  hero: SteamGridDB, uploaded by ariesps80, https://www.steamgriddb.com/hero/36351
+  logo: SteamGridDB, uploaded by Maxine, https://www.steamgriddb.com/logo/25520
+  cover: SteamGridDB, uploaded by knifeyspoony, https://www.steamgriddb.com/grid/132675
+  a: Steam store, app 632470
+  b: Steam store, app 632470
+
+rocket-league
+  hero: SteamGridDB, uploaded by Olympian, https://www.steamgriddb.com/hero/12763
+  logo: SteamGridDB, uploaded by eragonjkee, https://www.steamgriddb.com/logo/2335
+  cover: SteamGridDB, uploaded by Olympian, https://www.steamgriddb.com/grid/87950
+  a: Steam store, app 252950
+  b: SteamGridDB, uploaded by yst, https://www.steamgriddb.com/hero/19902
+
+doom
+  hero: Steam store, app 379720
+  logo: Steam store, app 379720
+  cover: Steam store, app 379720
+  a: Steam store, app 379720
+  b: Steam store, app 379720
+
+blue-prince
+  hero: SteamGridDB, uploaded by ImDatDude07, https://www.steamgriddb.com/hero/169694
+  logo: SteamGridDB, uploaded by ABH20, https://www.steamgriddb.com/logo/124636
+  cover: SteamGridDB, uploaded by SeeDborg, https://www.steamgriddb.com/grid/561144
+  a: Steam store, app 1569580
+  b: Steam store, app 1569580
+
+detroit-become-human
+  hero: SteamGridDB, uploaded by TUFKAC, https://www.steamgriddb.com/hero/9969
+  logo: SteamGridDB, uploaded by dvidko, https://www.steamgriddb.com/logo/16950
+  cover: SteamGridDB, uploaded by TUFKAC, https://www.steamgriddb.com/grid/61207
+  a: Steam store, app 1222140
+  b: Steam store, app 1222140
+
+sekiro
+  hero: SteamGridDB, uploaded by Luigi64, https://www.steamgriddb.com/hero/14714
+  logo: SteamGridDB, uploaded by anth, https://www.steamgriddb.com/logo/95050
+  cover: SteamGridDB, uploaded by OtrixM, https://www.steamgriddb.com/grid/145257
+  a: Steam store, app 814380
+  b: Steam store, app 814380
+
+pokemon-firered
+  hero: SteamGridDB, uploaded by David0Mario, https://www.steamgriddb.com/hero/54751
+  logo: SteamGridDB, uploaded by Ikari00, https://www.steamgriddb.com/logo/6433
+  cover: SteamGridDB, uploaded by CRIMINAL ELEMENTS, https://www.steamgriddb.com/grid/169091
+  a: SteamGridDB, uploaded by Tango, https://www.steamgriddb.com/hero/123796
+  b: SteamGridDB, uploaded by ALGAE, https://www.steamgriddb.com/hero/32204
+
+pokemon-black
+  hero: SteamGridDB, uploaded by Emiveira, https://www.steamgriddb.com/hero/122316
+  logo: SteamGridDB, uploaded by Achillobator, https://www.steamgriddb.com/logo/31381
+  cover: SteamGridDB, uploaded by Julia, https://www.steamgriddb.com/grid/96272
+  a: SteamGridDB, uploaded by Tango, https://www.steamgriddb.com/hero/123575
+  b: SteamGridDB, uploaded by RinkuSonic41, https://www.steamgriddb.com/hero/77581
+

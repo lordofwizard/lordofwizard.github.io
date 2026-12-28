@@ -1,0 +1,7 @@
+Book covers belong to their publishers and artists. Resized for this site.
+
+assassins-creed-*: assassinscreed.fandom.com (Penguin and Ubisoft covers)
+a-knight-of-the-seven-kingdoms: openlibrary.org
+dungeon-crawler-carl, carls-doomsday-scenario: penguinrandomhouse.com
+everything else: Apple Books, publishers' own artwork
+savarkar, the-stranger (.svg): drawn for this site
